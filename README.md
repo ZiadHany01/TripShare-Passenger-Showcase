@@ -1,4 +1,8 @@
-# 🚌 TripShare
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/54ccf5cf-888a-429d-8d85-6909c929bc13" alt="TripShare Banner" width="100%">
+</p>
+
+<h1 align="center"> TripShare</h1>
 
 TripShare is a dynamic transportation mobile application that connects passengers who share similar routes and travel needs.
 
@@ -35,16 +39,15 @@ Allows drivers to:
 # 📸 Screenshots
 
 ## Passenger Application
-
 <p align="center">
-  <img src="media/screenshots/home.png" width="250"/>
-  <img src="media/screenshots/trip_details.png" width="250"/>
-  <img src="media/screenshots/seat_booking.png" width="250"/>
-</p>
+<img width="250" alt="Screenshot_1778498025" src="https://github.com/user-attachments/assets/45f81793-4286-4f44-b930-ee8442632507" />  
+<img width="250" alt="Screenshot_1778498025" src="https://github.com/user-attachments/assets/4707df3f-3e79-4f66-a0f8-9c4d272d20a7" />
+<img width="250" alt="Screenshot_1778498025" src="https://github.com/user-attachments/assets/2d69a232-88ea-4a24-b19f-1c073684a3dd" />
+<img width="250" alt="Screenshot_1778498025" src="https://github.com/user-attachments/assets/cb816de1-14f2-48ce-b564-ac4582d21f71" />
+<img width="250" alt="Screenshot_1778498025" src="https://github.com/user-attachments/assets/c86b74e7-3847-46d7-8e51-be0b3d5fd19f" />
+<img width="250" alt="Screenshot_1778498025" src="https://github.com/user-attachments/assets/ce2017f7-467c-48f1-82da-4a590ccee9b2" />
 
-<p align="center">
-  <img src="media/screenshots/live_tracking.png" width="250"/>
-  <img src="media/screenshots/rating.png" width="250"/>
+  
 </p>
 
 ---
@@ -60,7 +63,7 @@ A walkthrough of the main passenger flow, including:
 
 ▶️ Watch the demo:
 
-[TripShare Demo Video](https://www.linkedin.com/in/ziad-hany-zh/)
+[TripShare Demo Video](https://drive.google.com/drive/folders/1EiMhZ8dh3x5g30i5a4Uv_wuMdP8utQLJ?usp=sharing)
 
 ---
 
